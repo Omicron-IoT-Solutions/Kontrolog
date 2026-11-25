@@ -70,12 +70,12 @@ private:
     int cont_fail=0;
     
     // Constants
-    const char* LORA_AppKey  = "B1:6B:6F:08:5C:88:78:67:0C:7B:A4:22:37:D5:9C:AC";    // OTAA
-    const char* LORA_NwkSKey = "84:46:98:82:E0:C7:6A:EE:62:FE:24:DA:D9:88:4D:D3";    // ABP
-    const char* LORA_AppSKey = "A6:74:3A:AD:5E:82:E7:10:A5:E7:22:59:96:18:82:D9";    // ABP
-    const char* LORA_DevEui  = "70:B3:D5:7E:D0:04:5B:4F";                            // OTAA
-    const char* LORA_AppEui  = "0A:10:20:30:40:50:60:78";                            // OTAA
-    const char* LORA_ID      = "26:0C:40:61";                                        // ABP
+    const char* LORA_AppKey  = "00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00";    // OTAA
+    const char* LORA_NwkSKey = "00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00";    // ABP
+    const char* LORA_AppSKey = "00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00";    // ABP
+    const char* LORA_DevEui  = "00:00:00:00:00:00:00:00";                            // OTAA
+    const char* LORA_AppEui  = "00:00:00:00:00:00:00:00";                            // OTAA
+    const char* LORA_ID      = "00:00:00:00";                                        // ABP
 };
 
 extern LoRa Lo;

@@ -37,7 +37,7 @@ extern wifi_esp_class Wi;
 // Ubidots Parser for Uplink and Downlink
 String Ubiserver;              // Free Ubidots Server
 String Ubi_token;              // Your Ubitoken
-String NodeRedServer = "http://165.232.144.120:1880/Kontrolog";       // Omicron
+String NodeRedServer = "http://your-node-red-server:1880/Kontrolog";       // Omicron
 
 /*---------------------------------------------------------------------------------------------------------------------
 //  ---- Send Data to Ubidots Server

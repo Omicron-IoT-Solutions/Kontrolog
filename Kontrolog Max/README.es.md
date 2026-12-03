@@ -28,7 +28,7 @@ El **Kontrolog Max** es un controlador programable basado en tecnología **ESP32
 Disponible en las ramas:
 
 * 🔧 [No-Code](https://github.com/Omicron-IoT-Solutions/Kontrolog/tree/No-Code/Kontrolog%20Max)
-* 🧑‍💻 [Full-Code](https://github.com/Omicron-IoT-Solutions/Kontrolog/tree/Full-Code/Kontrolog%20Max)
+* 🧑‍💻 [Full-Code](https://github.com/Omicron-IoT-Solutions/Kontrolog/tree/Full-Code)
 
 ---
 

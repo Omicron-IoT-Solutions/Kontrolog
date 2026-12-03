@@ -28,7 +28,7 @@ The **Kontrolog Mini** is a programmable controller based on **ESP32** technolog
 Available in the branches:
 
 * 🔧 [No-Code](https://github.com/Omicron-IoT-Solutions/Kontrolog/tree/No-Code/Kontrolog%20Mini).
-* 🧑‍💻 [Full-Code](https://github.com/Omicron-IoT-Solutions/Kontrolog/tree/Full-Code/Kontrolog%20Mini).
+* 🧑‍💻 [Full-Code](https://github.com/Omicron-IoT-Solutions/Kontrolog/tree/Full-Code).
 
 ---
 

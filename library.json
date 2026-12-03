@@ -23,7 +23,9 @@
   ],
   "export": {
     "exclude": [
-      "extras"
+      "extras",
+      "Kontrolog Mini",
+      "Kontrolog Max"
     ]
   }
 }

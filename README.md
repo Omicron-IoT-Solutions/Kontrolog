@@ -146,7 +146,7 @@ and TLA2518 ADCs).
 
 Video tutorials on [our YouTube channel](https://www.youtube.com/@Omicron-IoT-Solutions):
 [Discover the Kontrolog Mini](https://www.youtube.com/playlist?list=PLyuRcsMDP86IX-V9vOogLy5s5wDVxQtYA),
-[Discover the Kontrolog MAX](https://www.youtube.com/playlist?list=PLyuRcsMDP86IHX1T18kCR3aChnrA_CRiJ).
+[Discover the Kontrolog MAX](https://www.youtube.com/playlist?list=PLyuRcsMDP86JDWZMzDZXQ3Q6dz31OY2ym).
 
 ## 5. Support
 

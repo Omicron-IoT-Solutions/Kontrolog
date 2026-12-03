@@ -121,7 +121,7 @@ Esto permite configurar el Kontrolog Max sin código, desde una interfaz amigabl
 ¿Tienes preguntas o necesitas ayuda?
 
 * 📧 Correo electrónico: [solutions@omicroniot.com](mailto:solutions@omicroniot.com).
-* 📱 WhatsApp / Teléfono: [+57 317 4365062](https://api.whatsapp.com/send?phone=573176478281).
+* 📱 WhatsApp / Teléfono: [+57 317 4365062](https://api.whatsapp.com/send?phone=573174365062).
 
 ---
 

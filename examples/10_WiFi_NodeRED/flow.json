@@ -1,0 +1,99 @@
+[
+    {
+        "id": "kl_tab",
+        "type": "tab",
+        "label": "Kontrolog",
+        "disabled": false,
+        "info": "Kontrolog BSP example 10: the Kontrolog posts its readings to POST /kontrolog and receives {\"out1\": 0|1}. Use the two inject nodes to switch OUT1."
+    },
+    {
+        "id": "kl_http_in",
+        "type": "http in",
+        "z": "kl_tab",
+        "name": "POST /kontrolog",
+        "url": "/kontrolog",
+        "method": "post",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 140,
+        "y": 100,
+        "wires": [["kl_answer", "kl_debug"]]
+    },
+    {
+        "id": "kl_answer",
+        "type": "function",
+        "z": "kl_tab",
+        "name": "store data, answer out1",
+        "func": "// msg.payload = {\"ID\":\"<MAC>\",\"in1\":..,\"in2\":..,\"vbat\":..,\"out1\":..}\nflow.set('kontrolog_' + msg.payload.ID, msg.payload);\nmsg.payload = { out1: flow.get('out1') || 0 };\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "x": 380,
+        "y": 100,
+        "wires": [["kl_http_out"]]
+    },
+    {
+        "id": "kl_http_out",
+        "type": "http response",
+        "z": "kl_tab",
+        "name": "answer",
+        "statusCode": "",
+        "headers": {},
+        "x": 590,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "kl_debug",
+        "type": "debug",
+        "z": "kl_tab",
+        "name": "Kontrolog data",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "x": 380,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "kl_out1_on",
+        "type": "inject",
+        "z": "kl_tab",
+        "name": "OUT1 on",
+        "props": [{ "p": "payload" }],
+        "repeat": "",
+        "once": false,
+        "topic": "",
+        "payload": "1",
+        "payloadType": "num",
+        "x": 140,
+        "y": 240,
+        "wires": [["kl_set_out1"]]
+    },
+    {
+        "id": "kl_out1_off",
+        "type": "inject",
+        "z": "kl_tab",
+        "name": "OUT1 off",
+        "props": [{ "p": "payload" }],
+        "repeat": "",
+        "once": false,
+        "topic": "",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 140,
+        "y": 290,
+        "wires": [["kl_set_out1"]]
+    },
+    {
+        "id": "kl_set_out1",
+        "type": "change",
+        "z": "kl_tab",
+        "name": "flow.out1 = payload",
+        "rules": [{ "t": "set", "p": "out1", "pt": "flow", "to": "payload", "tot": "msg" }],
+        "x": 370,
+        "y": 260,
+        "wires": []
+    }
+]

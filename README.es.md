@@ -70,7 +70,7 @@ Bienvenido al repositorio oficial del **Kontrolog**, el controlador programable 
 ¿Quieres llevar Kontrolog a tu industria o proyecto?
 
 - 📧 Correo electrónico: solutions@omicroniot.com
-- 📱 WhatsApp / Teléfono: [+57 317 4365062](https://api.whatsapp.com/send?phone=573176478281)
+- 📱 WhatsApp / Teléfono: [+57 317 4365062](https://api.whatsapp.com/send?phone=573174365062)
 
 ---
 

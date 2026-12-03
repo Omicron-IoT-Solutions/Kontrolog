@@ -70,7 +70,7 @@ Welcome to the official repository of **Kontrolog**, the programmable controller
 Interested in bringing Kontrolog to your business or industry?
 
 - 📧 Email: solutions@omicroniot.com
-- 📱 WhatsApp / Phone: [+57 317 4365062](https://api.whatsapp.com/send?phone=573176478281)
+- 📱 WhatsApp / Phone: [+57 317 4365062](https://api.whatsapp.com/send?phone=573174365062)
 
 ---
 

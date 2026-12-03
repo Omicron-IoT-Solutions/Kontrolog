@@ -50,6 +50,12 @@ Encuentra videos explicativos sobre:
 * Uso del simulador HMI.
 * Configuración de entradas, salidas y parámetros básicos.
 
+Tutoriales en español:
+
+* Kontrolog Mini: [tutoriales](./Kontrolog%20Mini/Espa%C3%B1ol/Tutoriales) · [lista de reproducción](https://www.youtube.com/playlist?list=PLyuRcsMDP86IOURtYkReIhPS_bhISVsvN)
+* Kontrolog MAX: [tutoriales](./Kontrolog%20Max/Espa%C3%B1ol/Tutoriales) · [lista de reproducción](https://www.youtube.com/playlist?list=PLyuRcsMDP86IHX1T18kCR3aChnrA_CRiJ)
+* Todos los videos: [nuestro canal de YouTube](https://www.youtube.com/@Omicron-IoT-Solutions)
+
 ---
 
 ## 📞 Contacto:

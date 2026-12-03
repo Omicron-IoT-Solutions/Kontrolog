@@ -16,7 +16,7 @@ This branch contains the documentation and the basic header and source files tha
 
 ## **📁 BSP Structure**
 
-[Kontrolog\_Max\_BSP](https://github.com/Omicron-IoT-Solutions/Kontrolog/tree/Full-Code/Kontrolog%20Max/Kontrolog_Max_BSP)
+[Kontrolog\_Max\_BSP](https://github.com/Omicron-IoT-Solutions/Kontrolog/tree/Full-Code)
 
 ```text
 ├── docs
@@ -109,7 +109,7 @@ Save the changes. This will ensure successful compilation and correct operation 
 
 To ensure correct board configuration, replace the `esp32dev.json` file -found at the path `C:\Users\<YOUR_USER>\.platformio/platforms/espressif32/boards/`- with the customized version provided here:
 
-👉 [esp32dev.json](https://github.com/Omicron-IoT-Solutions/Kontrolog/blob/Full-Code/Kontrolog%20Max/esp32dev.json)
+👉 [esp32dev.json](https://github.com/Omicron-IoT-Solutions/Kontrolog/blob/OpenPLC/Kontrolog%20Max/esp32dev.json)
 
 This file contains advanced settings that enable optimized compilation and compatibility with Kontrolog Mini features.
 

@@ -56,6 +56,18 @@ Bienvenido al repositorio oficial del **Kontrolog**, el controlador programable 
 
 ---
 
+## 🧭 Elige tu modo de programación:
+
+Cada modo tiene su propia rama, con una carpeta para el Kontrolog Mini y otra para el Kontrolog MAX.
+
+| Modo | Para quién | Rama |
+|---|---|---|
+| **No-Code** | Usar el firmware estándar: configuración desde la pantalla, el portal web o la nube | [No-Code](https://github.com/Omicron-IoT-Solutions/Kontrolog/tree/No-Code) |
+| **Full-Code** | Escribir su propio programa en el Arduino IDE o PlatformIO con la librería Kontrolog (BSP) y sus ejemplos | [Full-Code](https://github.com/Omicron-IoT-Solutions/Kontrolog/tree/Full-Code) · [versiones](https://github.com/Omicron-IoT-Solutions/Kontrolog/releases) |
+| **OpenPLC** | Programar en los lenguajes de PLC IEC 61131-3 (ladder y otros) con OpenPLC | [OpenPLC](https://github.com/Omicron-IoT-Solutions/Kontrolog/tree/OpenPLC) |
+
+---
+
 ## 🌐 Enlaces útiles:
 
 - 🔗[Sitio web oficial](https://omicroniot.com/)

@@ -64,7 +64,6 @@ Each mode has its own branch, with a folder for the Kontrolog Mini and one for t
 |---|---|---|
 | **No-Code** | Use the standard firmware: configuration from the display, the web portal or the cloud | [No-Code](https://github.com/Omicron-IoT-Solutions/Kontrolog/tree/No-Code) |
 | **Full-Code** | Write your own program in the Arduino IDE or PlatformIO with the Kontrolog library (BSP) and its examples | [Full-Code](https://github.com/Omicron-IoT-Solutions/Kontrolog/tree/Full-Code) · [releases](https://github.com/Omicron-IoT-Solutions/Kontrolog/releases) |
-| **OpenPLC** | Program in the IEC 61131-3 PLC languages (ladder and others) with OpenPLC | [OpenPLC](https://github.com/Omicron-IoT-Solutions/Kontrolog/tree/OpenPLC) |
 
 ---
 

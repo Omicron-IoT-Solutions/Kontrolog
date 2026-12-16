@@ -16,5 +16,4 @@ Kontrolog MAX, include this header in your program:
 - 🔌 Communication module and ADC: [extras/Components](../extras/Components)
 - Other modes of the Kontrolog MAX:
   [No-Code](https://github.com/Omicron-IoT-Solutions/Kontrolog/tree/No-Code/Kontrolog%20Max) ·
-  [OpenPLC](https://github.com/Omicron-IoT-Solutions/Kontrolog/tree/OpenPLC/Kontrolog%20Max) ·
   [Home](https://github.com/Omicron-IoT-Solutions/Kontrolog/tree/Home/Kontrolog%20Max)

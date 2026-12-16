@@ -1,7 +1,7 @@
 // Board layer (HAL): the same functions on every Kontrolog board.
 //
-// Only the board layer knows the pins and chips of the hardware: the firmware, the BSP examples
-// and the OpenPLC glue use these functions. Each board implements them in kontrolog/<board>/
+// Only the board layer knows the pins and chips of the hardware: the firmware and the BSP
+// examples use these functions. Each board implements them in kontrolog/<board>/
 // (board_pins.h + board_impl.h, header only). The board is selected with KONTROLOG_MINI or
 // KONTROLOG_MAX: a sketch includes <KontrologMini.h> or <KontrologMax.h>; PlatformIO projects may
 // also pass -D KONTROLOG_MINI / -D KONTROLOG_MAX.

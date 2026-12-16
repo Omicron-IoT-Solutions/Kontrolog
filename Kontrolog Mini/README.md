@@ -16,5 +16,4 @@ Kontrolog Mini, include this header in your program:
 - 🔌 Communication module and ADC: [extras/Components](../extras/Components)
 - Other modes of the Kontrolog Mini:
   [No-Code](https://github.com/Omicron-IoT-Solutions/Kontrolog/tree/No-Code/Kontrolog%20Mini) ·
-  [OpenPLC](https://github.com/Omicron-IoT-Solutions/Kontrolog/tree/OpenPLC/Kontrolog%20Mini) ·
   [Home](https://github.com/Omicron-IoT-Solutions/Kontrolog/tree/Home/Kontrolog%20Mini)
